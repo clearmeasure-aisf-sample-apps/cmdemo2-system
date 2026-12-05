@@ -1,0 +1,40 @@
+{
+  "generated": "2026-12-05T00:50:35Z",
+  "currency": "USD",
+  "asOf": "2026-12-04",
+  "system": {
+    "yesterday": 0.0,
+    "last7Days": 0.02,
+    "monthToDate": 0.0
+  },
+  "environments": [
+    {
+      "name": "tdd",
+      "yesterday": 0.0,
+      "last7Days": 0.02,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "uat",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "prod",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "shared",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    }
+  ]
+}
